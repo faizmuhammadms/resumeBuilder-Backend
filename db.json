@@ -1,0 +1,84 @@
+{
+  "resumeDatas": [
+    {
+      "fullName": "fauz",
+      "location": "tholikuzhy",
+      "jobRole": "Frontend Developer",
+      "emails": "",
+      "contactNumber": "7902410034",
+      "linkedinLink": "qwertyuio",
+      "githubLink": "asdfghjk",
+      "degree": "btech",
+      "university": "ktu",
+      "yog": 0,
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Responsive Design",
+        "Tailwind CSS",
+        "Bootstrap",
+        "DOM Manipulation",
+        "Cross Browser Compatibility",
+        "Git"
+      ],
+      "summary": "Creative frontend developer with expertise in building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and modern frameworks. Passionate about creating engaging user experiences and optimizing web performance.",
+      "email": "mail2faiz",
+      "year": "2026",
+      "id": 1
+    },
+    {
+      "fullName": "cvhjk",
+      "location": "bnm",
+      "jobRole": "Data Scientist",
+      "email": "bjk",
+      "contactNumber": "bn,",
+      "linkedinLink": "bnm,",
+      "githubLink": "nm",
+      "degree": "bnm",
+      "university": "nk",
+      "year": "bnm,",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "id": 2
+    },
+    {
+      "fullName": "fadhi",
+      "location": "kilimanoor",
+      "jobRole": "Data Analyst",
+      "email": "mail2qwe@gmail.com",
+      "contactNumber": "7903421990",
+      "linkedinLink": "1qwersdfg",
+      "githubLink": "dfghjk",
+      "degree": "btech",
+      "university": "ktu",
+      "year": "2026",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": 3
+    }
+  ]
+}
